@@ -7,8 +7,6 @@ Albert Adamyan
 albert@linux:~$ cat /etc/focus
 Linux Kernel & Internals · C/C++ · Network Security · Containers · Air-Gapped Infra · CI/CD
 
-albert@linux:~$ uptime
-building reliable systems since 2023
 ```
 
 <p align="center">
