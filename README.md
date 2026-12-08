@@ -83,6 +83,16 @@ Linux Kernel & Internals · C/C++ · Network Security · Containers · Air-Gappe
 
 ---
 
+#### 🔐 [linux-mail-proxy-infra](https://github.com/CreatorShyMoon/linux-mail-proxy-infra) — продакшн-стек DNS, AAA, прокси и почты на Ubuntu 26.04
+> **Простыми словами:** Полностью автоматизированное развертывание и защита корпоративной сетевой инфраструктуры с нуля на одном малоресурсном VPS (`1 vCPU`, `512 MB RAM`).
+
+* **Сеть, AAA и прокси:** Авторитетный `BIND 9` (AXFR-репликация и рекурсия строго на localhost), разделение аутентификации между `OpenLDAP` и `FreeRADIUS` (`pam_radius_auth`), зашифрованный `Squid` HTTPS-прокси (`lego` Let's Encrypt) и `Dante SOCKS5` с анти-SSRF блокировкой локальных подсетей и портов `22`/`25`.
+* **Почтовый стек и защита:** Виртуальные ящики `Postfix` + `Dovecot 2.4` (Maildir, LMTP, TLS, опциональный внешний SMTP-релей на порту `587`), веб-почта `Roundcube` (`Nginx`, `PHP 8.5-FPM`, `PostgreSQL 18`), фаервол `iptables`/`ip6tables` (`INPUT DROP`), `fail2ban` (4 джейла), фильтрация логов в `rsyslogd` и локальный `snmpd`.
+
+`Ubuntu 26.04` `Bash` `BIND 9` `OpenLDAP` `FreeRADIUS` `Squid` `Dante SOCKS5` `Postfix` `Dovecot 2.4` `Roundcube` `Nginx` `PostgreSQL 18` `iptables` `fail2ban`
+
+---
+
 #### 🖥️ [TUIOpenMath_Server (SysOpenMath)](https://github.com/CreatorShyMoon/TUIOpenMath_Server) — развертывание сред на машинах без интернета
 > **Простыми словами:** Комплекс для быстрой установки рабочих и научных сред (Python, Julia, JupyterLab) на изолированные компьютеры, полностью отрезанные от сети (Air-Gapped).
 
@@ -192,6 +202,16 @@ Rather than just using abstraction layers, I focus on how things operate under t
 * **Links:** [Discord Server](https://discord.gg/4qrpCGP8F) · [TikTok @finalsectorarma3](https://www.tiktok.com/@finalsectorarma3)
 
 `SQF` `Arma 3` `Linux Dedicated Server` `Networking RPC` `remoteExec` `Multiplayer Sync`
+
+---
+
+#### 🔐 [linux-mail-proxy-infra](https://github.com/CreatorShyMoon/linux-mail-proxy-infra) — Automated DNS, AAA, Proxy & Mail Stack (Ubuntu 26.04)
+> **In Plain English:** Production-grade network, authentication, proxy, and mail infrastructure deployed and hardened from scratch on a constrained `1 vCPU / 512 MB RAM` VPS.
+
+* **DNS, AAA & Transit Proxies:** Authoritative `BIND 9` with AXFR replication and localhost-only recursion, split directory/AAA via `OpenLDAP` and `FreeRADIUS` (`pam_radius_auth`), TLS-encrypted `Squid` HTTPS proxy (`lego` Let's Encrypt), and `Dante SOCKS5` hardened against SSRF (`RFC1918` + ports `22`/`25` blocked).
+* **Mail Stack & Hardening:** `Postfix` + `Dovecot 2.4` virtual Maildir mailboxes (LDAP lookup, LMTP, TLS, optional port-`587` SMTP relay), `Roundcube` webmail (`Nginx`, `PHP 8.5-FPM`, `PostgreSQL 18`), `iptables`/`ip6tables` (`INPUT DROP`), `fail2ban` (4 jails), `rsyslogd` log routing, and local `snmpd`.
+
+`Ubuntu 26.04` `Bash` `BIND 9` `OpenLDAP` `FreeRADIUS` `Squid` `Dante SOCKS5` `Postfix` `Dovecot 2.4` `Roundcube` `Nginx` `PostgreSQL 18` `iptables` `fail2ban`
 
 ---
 
